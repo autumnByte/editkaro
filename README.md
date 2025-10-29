@@ -38,16 +38,6 @@ A modern, responsive portfolio website for a professional video editing agency. 
 
 [View Live Website](https://autumnbyte.github.io/editkaro/)
 
-## 📸 Screenshots
-
-### Desktop View
-![Desktop Hero Section](<img width="1403" height="946" alt="Screenshot 2025-10-30 013001" src="https://github.com/user-attachments/assets/e7462af9-e2ad-46db-814a-886d993dea33" />)
-
-![Desktop Expertise](<img width="1604" height="950" alt="Screenshot 2025-10-30 012948" src="https://github.com/user-attachments/assets/79a7f1f9-8bb7-41b6-82e1-bc63a29eda76" />)
-
-![Desktop Portfolio](<img width="1484" height="943" alt="Screenshot 2025-10-30 013014" src="https://github.com/user-attachments/assets/4475f5c9-f0e6-4f80-8769-c622ba9bdd4f" />)
-
-
 ## 🛠️ Technologies Used
 
 - **HTML5** - Semantic markup and structure
